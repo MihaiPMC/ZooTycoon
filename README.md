@@ -1,5 +1,7 @@
 # ZooTycoon
 
+This repository holds an early coursework version. See [Zoo Management Simulator](https://github.com/MihaiPMC/proiectOOP) for the later implementation.
+
 ## Introducere
 Acesta este un proiect de tip joc, inspirat din jocul Zoo Tycoon, în care jucătorul își poate construi și gestiona propriul zoo. Proiectul este realizat în C++ și utilizează biblioteca SFML pentru grafică și interacțiune.
 
